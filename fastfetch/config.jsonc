@@ -1,0 +1,39 @@
+{
+    "logo": {
+        "source": "ubuntu",
+        "color": {
+            "1": "#cba6f7",
+            "2": "#a78bfa",
+            "3": "#6941a5"
+        },
+        "padding": {
+            "top": 1,
+            "right": 4
+        }
+    },
+    "display": {
+        "separator": "  │  ",
+        "color": {
+            "keys": "#cba6f7",
+            "title": "#a78bfa"
+        }
+    },
+    "modules": [
+        "title",
+        "separator",
+        "os",
+        "kernel",
+        "uptime",
+        "de",
+        "shell",
+        "terminal",
+        "break",
+        "cpu",
+        "gpu",
+        "memory",
+        "disk",
+        "display",
+        "break",
+        "colors"
+    ]
+}

@@ -1,0 +1,9 @@
+.bashrc
+gnome-settings.ini
+packages.txt
+.env
+.env.*
+*.key
+*.pem
+*.log
+private/

@@ -1,0 +1,25 @@
+format = """
+$username$directory$git_branch$git_status
+$character"""
+
+add_newline = true
+
+[username]
+show_always = true
+style_user = "bold #cba6f7"
+format = "[$user]($style) "
+
+[directory]
+style = "bold #a78bfa"
+format = "[$path]($style) "
+truncation_length = 3
+
+[character]
+success_symbol = "[❯](bold #cba6f7)"
+error_symbol = "[❯](bold #f38ba8)"
+
+[git_branch]
+style = "bold #f5c2e7"
+
+[git_status]
+style = "#f5c2e7"
