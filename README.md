@@ -38,18 +38,3 @@ A minimal purple-themed Ubuntu desktop with a customized terminal, live system m
 ## Hardware
 
 AMD Ryzen 5 5600X, NVIDIA GeForce RTX 5060 Ti, 16 GB DDR4 RAM, 2560 × 1440 at 170 Hz.
-
-## Project goals
-
-Practice Linux configuration, shell commands, version control and reproducible workstation setup as part of my DevOps learning journey.
-
-## Roadmap
-
-- [x] Terminal customization
-- [x] GNOME customization
-- [x] System monitoring
-- [x] Local configuration backup
-- [ ] Automated installation script
-- [ ] Configuration restoration guide
-
-The wallpaper and third-party themes belong to their respective creators. Screenshots illustrate the setup; the original wallpaper is not distributed separately here.
